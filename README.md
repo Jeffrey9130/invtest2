@@ -2,6 +2,19 @@
 
 An intelligent multi-warehouse inventory management and allocation optimization system with three calculation engines.
 
+## 🚀 Deployed Application
+
+**The application is now live and accessible at:**
+- **Frontend**: https://inventory-transfer-app-kwqe3urc.devinapps.com
+- **Backend API**: https://app-vswtcgcx.fly.dev
+- **API Documentation**: https://app-vswtcgcx.fly.dev/docs
+
+**Default Login Credentials:**
+- **Admin**: `admin@example.com` / `admin123`
+- **User**: `user@example.com` / `user123`
+
+> **Note**: The deployed application uses an in-memory database. Data will be reset when the server restarts, which is expected behavior for this deployment.
+
 ## Overview
 
 This system provides data-driven inventory allocation recommendations through:
