@@ -1,9 +1,8 @@
 import { useState, useEffect } from 'react';
 import { api } from '../lib/api';
-import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 
-export default function ScenariosPage({ userRole }: { userRole: string }) {
+export default function ScenariosPage() {
   const [scenarios, setScenarios] = useState<any[]>([]);
 
   useEffect(() => {

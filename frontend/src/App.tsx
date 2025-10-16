@@ -131,7 +131,7 @@ function App() {
         {currentPage === 'dashboard' && <DashboardPage />}
         {currentPage === 'health' && <HealthMonitoringPage />}
         {currentPage === 'data' && <DataManagementPage userRole={userRole} />}
-        {currentPage === 'scenarios' && <ScenariosPage userRole={userRole} />}
+        {currentPage === 'scenarios' && <ScenariosPage />}
         {currentPage === 'solver' && <SolverPage />}
         {currentPage === 'history' && <HistoryPage />}
       </main>
